@@ -11,16 +11,16 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#EC4899',
-          light: '#F472B6',
-          dark: '#DB2777',
-          glow: 'rgba(236, 72, 153, 0.4)',
+          DEFAULT: '#6366F1', // Indigo
+          light: '#818CF8',
+          dark: '#4F46E5',
+          glow: 'rgba(99, 102, 241, 0.4)',
         },
         secondary: {
-          DEFAULT: '#8B5CF6',
-          light: '#A78BFA',
-          dark: '#7C3AED',
-          glow: 'rgba(139, 92, 246, 0.4)',
+          DEFAULT: '#A855F7', // Purple
+          light: '#C084FC',
+          dark: '#9333EA',
+          glow: 'rgba(168, 85, 247, 0.4)',
         },
         accent: {
           DEFAULT: '#06B6D4',
@@ -28,15 +28,15 @@ const config: Config = {
           dark: '#0891B2',
         },
         dark: {
-          DEFAULT: '#000000',
-          50: '#0a0a0a',
-          100: '#111111',
-          200: '#1a1a1a',
-          300: '#222222',
-          400: '#2a2a2a',
-          500: '#333333',
-          card: '#111111',
-          border: '#2a2a2a',
+          DEFAULT: '#030712', // Richer black/gray
+          50: '#0B0F19',
+          100: '#111827',
+          200: '#1F2937',
+          300: '#374151',
+          400: '#4B5563',
+          500: '#6B7280',
+          card: '#111827', // Gray 900
+          border: '#1F2937', // Gray 800
         },
         light: {
           DEFAULT: '#FFFFFF',
@@ -55,9 +55,9 @@ const config: Config = {
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-cinematic': 'linear-gradient(135deg, #0F0F0F 0%, #1A1A2E 25%, #16213E 50%, #0F3460 75%, #1A1A2E 100%)',
-        'gradient-pink-purple': 'linear-gradient(135deg, #EC4899 0%, #8B5CF6 100%)',
-        'mesh-gradient': 'radial-gradient(at 40% 20%, rgba(236, 72, 153, 0.3) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(139, 92, 246, 0.3) 0px, transparent 50%), radial-gradient(at 0% 50%, rgba(6, 182, 212, 0.2) 0px, transparent 50%)',
+        'gradient-cinematic': 'linear-gradient(135deg, #030712 0%, #111827 50%, #1F2937 100%)',
+        'gradient-pink-purple': 'linear-gradient(135deg, #6366F1 0%, #A855F7 100%)',
+        'mesh-gradient': 'radial-gradient(at 40% 20%, rgba(99, 102, 241, 0.3) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(168, 85, 247, 0.3) 0px, transparent 50%), radial-gradient(at 0% 50%, rgba(6, 182, 212, 0.2) 0px, transparent 50%)',
       },
       boxShadow: {
         'card': '0 4px 20px rgba(0, 0, 0, 0.1)',

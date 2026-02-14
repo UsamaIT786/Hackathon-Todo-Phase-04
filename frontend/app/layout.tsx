@@ -24,15 +24,15 @@ export const metadata: Metadata = {
   description:
     'A stunning, cinematic task management application with beautiful animations and dark mode.',
   keywords: ['todo', 'tasks', 'productivity', 'task management', 'dark mode'],
-  authors: [{ name: 'TodoApp Team' }],
-  creator: 'TodoApp',
+  authors: [{ name: 'Usama Muzammil' }],
+  creator: 'Usama Muzammil',
 };
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
-  themeColor: '#EC4899',
+  themeColor: '#6366F1', // Indigo
 };
 
 export default function RootLayout({
@@ -43,11 +43,17 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable + " " + poppins.variable + " dark"} suppressHydrationWarning>
       <body className='min-h-screen antialiased transition-colors duration-300'>
+        <div className="animated-bg" />
+        <div className="particles">
+          <div className="particle" />
+          <div className="particle" />
+          <div className="particle" />
+        </div>
         <a href='#main-content' className='skip-to-main'>
           Skip to main content
         </a>
         <Providers>
-          <div className='flex flex-col min-h-screen'>
+          <div className='flex flex-col min-h-screen relative z-10'>
             <main id='main-content' className='flex-1'>
               {children}
             </main>
